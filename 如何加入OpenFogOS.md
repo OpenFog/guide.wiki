@@ -1,5 +1,5 @@
 1.  加入方式
-[OpenFogOS支持硬件设备列表及教程](https://blog.csdn.net/weixin_44388511/article/details/87881369)
+[OpenFogOS支持硬件设备列表及教程](https://github.com/OpenFog/guide/wiki/%E6%94%AF%E6%8C%81%E7%A1%AC%E4%BB%B6%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8)
 
 2. 访问https://i.openfogos.com（或直接在路由器的OpenFogOS界面中点击账号绑定提现） 注册登录。
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190226115502328.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDM4ODUxMQ==,size_16,color_FFFFFF,t_70)
