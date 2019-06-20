@@ -1,0 +1,16 @@
+# [Home](https://github.com/OpenFog/guide/wiki)
+# [项目简介](https://github.com/OpenFog/guide/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
+# [支持硬件设备列表](https://github.com/OpenFog/guide/wiki/%E6%94%AF%E6%8C%81%E7%A1%AC%E4%BB%B6%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8)
+# 节点安装方法
+## [x86_64平台OpenFogOS安装指南](https://github.com/OpenFog/guide/wiki/x86_64%E5%B9%B3%E5%8F%B0OpenFogOS%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)
+## [通过安装ipk包加入OpenFogOS激励计划](https://github.com/OpenFog/guide/wiki/%E9%80%9A%E8%BF%87%E5%AE%89%E8%A3%85ipk%E5%8C%85%E5%8A%A0%E5%85%A5OpenFogOS%E6%BF%80%E5%8A%B1%E8%AE%A1%E5%88%92)
+# 节点绑定方法
+## [节点绑定方法（本机直接绑定）](https://github.com/OpenFog/guide/wiki/%E8%8A%82%E7%82%B9%E7%BB%91%E5%AE%9A%E6%96%B9%E6%B3%95%EF%BC%88%E6%9C%AC%E6%9C%BA%E7%9B%B4%E6%8E%A5%E7%BB%91%E5%AE%9A%EF%BC%89)
+## [节点绑定方法（远程绑定）](https://github.com/OpenFog/guide/wiki/%E8%8A%82%E7%82%B9%E7%BB%91%E5%AE%9A%E6%96%B9%E6%B3%95%EF%BC%88%E8%BF%9C%E7%A8%8B%E7%BB%91%E5%AE%9A%EF%BC%89)
+# 收益提升
+## [节点收益提升方法](https://github.com/OpenFog/guide/wiki/%E8%8A%82%E7%82%B9%E6%94%B6%E7%9B%8A%E6%8F%90%E5%8D%87%E6%96%B9%E6%B3%95)
+## [如何使设备更加靠近公网](https://github.com/OpenFog/guide/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E8%AE%BE%E5%A4%87%E6%9B%B4%E5%8A%A0%E9%9D%A0%E8%BF%91%E5%85%AC%E7%BD%91)
+## 云服务器开放防火墙端口
+### [腾讯云开启服务器防火墙端口](https://github.com/OpenFog/guide/wiki/%E8%85%BE%E8%AE%AF%E4%BA%91%E5%BC%80%E5%90%AF%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%98%B2%E7%81%AB%E5%A2%99%E7%AB%AF%E5%8F%A3)
+### [阿里云开启服务器防火墙端口](https://github.com/OpenFog/guide/wiki/%E9%98%BF%E9%87%8C%E4%BA%91%E5%BC%80%E5%90%AF%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%98%B2%E7%81%AB%E5%A2%99%E7%AB%AF%E5%8F%A3)
+# [常见问题](https://github.com/OpenFog/guide/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
