@@ -11,13 +11,12 @@ OpenFogOS共享激励计划是Pear面向用户推出的与用户共创价值、�
 4. 享受看得见的现金激励（收益满一元即可微信提现）及多样的收益模式选择（商品兑换/代金券/优惠券）。
 
 # [如何加入OpenFogOS](https://github.com/OpenFog/guide/wiki/%E5%A6%82%E4%BD%95%E5%8A%A0%E5%85%A5OpenFogOS)
-2. 访问https://i.openfogos.com（或直接在路由器的OpenFogOS界面中点击账号绑定提现） 注册登录。
+1. 访问https://i.openfogos.com（或直接在路由器的OpenFogOS界面中点击账号绑定提现） 注册登录。
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190226115502328.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDM4ODUxMQ==,size_16,color_FFFFFF,t_70)
-
-3. 确保手机/电脑已经连接到路由器下，点击绑定新节点，确认绑定，即可加入OpenFogOS激励计划。
+2. 确保手机/电脑已经连接到路由器下，点击绑定新节点，确认绑定，即可加入OpenFogOS激励计划。
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190226115610973.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDM4ODUxMQ==,size_16,color_FFFFFF,t_70)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190111143019245.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDM4ODUxMQ==,size_16,color_FFFFFF,t_70)
-4. 保持设备在线即可至少获得0.1元/天的收益。（累计满一元可以微信红包提现）
+3.保持设备在线即可至少获得0.1元/天的收益。（累计满一元可以微信红包提现）
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190226115905239.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDM4ODUxMQ==,size_16,color_FFFFFF,t_70)
 
 # [支持硬件设备列表](https://github.com/OpenFog/guide/wiki/%E6%94%AF%E6%8C%81%E7%A1%AC%E4%BB%B6%E8%AE%BE%E5%A4%87%E5%88%97%E8%A1%A8)
