@@ -1,6 +1,6 @@
 # [项目简介](https://github.com/OpenFog/guide/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
 
-深圳梨享计算有限公司（Pear Inc.[官网](https://pear.hk)），是全球领先的雾计算服务商。2017年5月成立之初即获得了来自联想的天使及战略投资。目前Pear已成为中国最大的互联网公司的雾计算资源和服务的最大供应商，且为其云业务的独家。
+深圳梨享计算有限公司（Pear Inc.[官网：pear.hk](https://pear.hk)），是全球领先的雾计算服务商。2017年5月成立之初即获得了来自联想的天使及战略投资。目前Pear已成为中国最大的互联网公司的雾计算资源和服务的最大供应商，且为其云业务的独家。
 
 OpenFogOS共享激励计划是Pear面向用户推出的与用户共创价值、共享成功的明星项目。
 
@@ -31,15 +31,15 @@ x86_64系列
 Windows7/8/10企业版或专业版或以上；苹果MacOS：<br>
 （需要手动安装Docker）<br></td>    
       <td >Server</td>  
-        <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=MNrP5RTZ"> 安装教程</a></td>
-        <td> <a href="https://km.webrtc.win/index.php?share/file&user=102&sid=hYN7eKXq "  >远程绑定</a>  
+        <td><a href="https://github.com/OpenFog/guide/wiki/x86_64%E5%B9%B3%E5%8F%B0OpenFogOS%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97"> 安装教程</a></td>
+        <td> <a href="https://github.com/OpenFog/guide/wiki/%E8%8A%82%E7%82%B9%E7%BB%91%E5%AE%9A%E6%96%B9%E6%B3%95%EF%BC%88%E8%BF%9C%E7%A8%8B%E7%BB%91%E5%AE%9A%EF%BC%89"  >远程绑定</a>  
   </td>
     </tr>
     <tr>
            <td >Desktop</td>  
-        <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=MNrP5RTZ"> 安装教程</a></td>
-        <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=zEskIdJc "  >本机绑定</a>  或
-              <a href="https://km.webrtc.win/index.php?share/file&user=102&sid=hYN7eKXq"  >远程绑定</a>  
+        <td><a href="https://github.com/OpenFog/guide/wiki/x86_64%E5%B9%B3%E5%8F%B0OpenFogOS%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97"> 安装教程</a></td>
+        <td><a href="https://github.com/OpenFog/guide/wiki/%E8%8A%82%E7%82%B9%E7%BB%91%E5%AE%9A%E6%96%B9%E6%B3%95%EF%BC%88%E6%9C%AC%E6%9C%BA%E7%9B%B4%E6%8E%A5%E7%BB%91%E5%AE%9A%EF%BC%89"  >本机绑定</a>  或
+              <a href="https://github.com/OpenFog/guide/wiki/%E8%8A%82%E7%82%B9%E7%BB%91%E5%AE%9A%E6%96%B9%E6%B3%95%EF%BC%88%E8%BF%9C%E7%A8%8B%E7%BB%91%E5%AE%9A%EF%BC%89"  >远程绑定</a>  
     </tr>
     <tr>
         <td >宝塔面板BT-Panel</td>  
@@ -64,8 +64,8 @@ MTK7621系列
     <tr>
         <td rowspan="2">newifi3(新路由三）</td>    
       <td >官方原厂固件</td>  
-        <td><a href=" https://km.webrtc.win/index.php?share/file&user=102&sid=ijzfqVM4">新三正常挖黄金可直接绑定加入</a>或
-        <a href="https://km.webrtc.win/index.php?share/file&user=102&sid=yYZbkK6W">安装ipk加入</a></td>
+        <td><a href=" https://github.com/OpenFog/guide/wiki/%E5%A6%82%E4%BD%95%E5%8A%A0%E5%85%A5OpenFogOS">新三正常挖黄金可直接绑定加入</a>或
+        <a href="https://github.com/OpenFog/guide/wiki/%E9%80%9A%E8%BF%87%E5%AE%89%E8%A3%85ipk%E5%8C%85%E5%8A%A0%E5%85%A5OpenFogOS%E6%BF%80%E5%8A%B1%E8%AE%A1%E5%88%92">安装ipk加入</a></td>
     </tr>
     <tr>
         <td >PandoraBox</td>  
@@ -75,20 +75,20 @@ MTK7621系列
     <!-- <tr>
     <td>newifi3(新路由三）</td>
     <td>PandoraBox</td>
-    <td><a href="https://blog.csdn.net/weixin_44388511/article/details/86707082">安装ipk加入</a></td>
+    <td><a href="https://github.com/OpenFog/guide/wiki/PandoraBox%E9%80%9A%E8%BF%87%E5%AE%89%E8%A3%85ipk%E5%8A%A0%E5%85%A5OpenFogOS%E6%BF%80%E5%8A%B1%E8%AE%A1%E5%88%92(MTK7621%E7%B3%BB%E5%88%97)">安装ipk加入</a></td>
     </tr> -->
     <td>newifi2(新路由二）</td>
     <td>PandoraBox</td>
-    <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=R83uMVsz">安装ipk加入</a></td>
+    <td><a href="https://github.com/OpenFog/guide/wiki/PandoraBox%E9%80%9A%E8%BF%87%E5%AE%89%E8%A3%85ipk%E5%8A%A0%E5%85%A5OpenFogOS%E6%BF%80%E5%8A%B1%E8%AE%A1%E5%88%92(MTK7621%E7%B3%BB%E5%88%97)">安装ipk加入</a></td>
     </tr>
     <td>友华WR12000JS</td>
     <td>PandoraBox</td>
-    <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=R83uMVsz">安装ipk加入</a></td>
+    <td><a href="https://github.com/OpenFog/guide/wiki/PandoraBox%E9%80%9A%E8%BF%87%E5%AE%89%E8%A3%85ipk%E5%8A%A0%E5%85%A5OpenFogOS%E6%BF%80%E5%8A%B1%E8%AE%A1%E5%88%92(MTK7621%E7%B3%BB%E5%88%97)">安装ipk加入</a></td>
     </tr>
     <tr>
     <td>极路由B70</td>
     <td>PandoraBox</td>
-    <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=R83uMVsz">安装ipk加入</a></td>
+    <td><a href="https://github.com/OpenFog/guide/wiki/PandoraBox%E9%80%9A%E8%BF%87%E5%AE%89%E8%A3%85ipk%E5%8A%A0%E5%85%A5OpenFogOS%E6%BF%80%E5%8A%B1%E8%AE%A1%E5%88%92(MTK7621%E7%B3%BB%E5%88%97)">安装ipk加入</a></td>
     </tr>
 </table>
 
