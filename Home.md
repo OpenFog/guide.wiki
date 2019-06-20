@@ -91,29 +91,7 @@ MTK7621系列
     <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=R83uMVsz">安装ipk加入</a></td>
     </tr>
 </table>
-MTK7620系列
-<table>
-    <tr>
-        <td>硬件名称</td> 
-        <td>操作系统</td> 
-        <td>安装教程</td> 
-   </tr>
-    <td>优酷路由宝YK-L1</td>
-    <td>PandoraBox</td>
-    <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=6EmwnfU8">安装ipk加入</a></td>
-    </tr>
-    <tr>
-    <td>newifi mini</td>
-    <td>PandoraBox</td>
-    <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=6EmwnfU8">安装ipk加入</a></td>
-    </tr>
-     <tr>  
-    <td>newifi y1s(联想云路由）</td>
-    <td>PandoraBox</td>
-    <td><a href="https://km.webrtc.win/index.php?share/file&user=102&sid=6EmwnfU8">安装ipk加入</a></td>
-    </tr> 
-    <tr>
-</table>
+
 
 
 
