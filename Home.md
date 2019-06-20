@@ -1,4 +1,4 @@
-[项目简介](https://github.com/OpenFog/guide/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
+# [项目简介](https://github.com/OpenFog/guide/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
 
 深圳梨享计算有限公司（Pear Inc.[官网](https://pear.hk)），是全球领先的雾计算服务商。2017年5月成立之初即获得了来自联想的天使及战略投资。目前Pear已成为中国最大的互联网公司的雾计算资源和服务的最大供应商，且为其云业务的独家。
 
