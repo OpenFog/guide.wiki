@@ -1,1 +1,1 @@
-Welcome to the guide wiki!
+[项目简介](https://github.com/OpenFog/guide/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
